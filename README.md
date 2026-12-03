@@ -1,6 +1,6 @@
 # LinkBunny Exchange MCP Server
 
-Run contextual nofollow link exchanges for sites you control from VS Code. The extension registers [LinkBunny's local MCP server](https://www.npmjs.com/package/@linkbunny/mcp/v/0.1.11) so Copilot agent mode can check your account and sites, help you register a site and work through one link request at a time. Approve each account-changing call and publish placements through your own site workflow.
+Run contextual nofollow link exchanges for sites you control from VS Code. The extension registers [LinkBunny's local MCP server](https://www.npmjs.com/package/@linkbunny/mcp/v/0.1.12) so Copilot agent mode can check your account and sites, help you register a site and work through one link request at a time. Approve each account-changing call and publish placements through your own site workflow.
 
 The first exchange is free for one site. A subscription covers further exchanges across up to 10 sites. [Plans and limits](https://getlinkbunny.com/pricing)
 
@@ -9,10 +9,10 @@ The first exchange is free for one site. A subscription covers further exchanges
 You need Node.js 22 or newer with `npx` on the PATH of the process that launches the MCP server. In a terminal on that machine, run:
 
 ```sh
-npx -y @linkbunny/mcp@0.1.11 login
+npx -y @linkbunny/mcp@0.1.12 login
 ```
 
-Complete sign-in in your browser. The CLI saves it in the macOS Keychain or Linux Secret Service. See the [CLI sign-in guide](https://www.npmjs.com/package/@linkbunny/mcp/v/0.1.11#sign-in-with-your-browser) for other platforms and storage options.
+Complete sign-in in your browser. The CLI saves it in the macOS Keychain or Linux Secret Service. See the [CLI sign-in guide](https://www.npmjs.com/package/@linkbunny/mcp/v/0.1.12#sign-in-with-your-browser) for other platforms and storage options.
 
 ## Use it
 

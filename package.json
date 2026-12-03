@@ -2,7 +2,7 @@
   "name": "linkbunny-exchange",
   "displayName": "LinkBunny Exchange MCP Server",
   "description": "Adds LinkBunny's local MCP server so Copilot agent mode can run contextual nofollow link exchanges for sites you control, one approved action at a time.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "linkbunny",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",

@@ -123,7 +123,7 @@ describe("public copy", () => {
 
   test("uses the same pinned package for sign-in and the provider", () => {
     const packageSpec = source.match(/PACKAGE_SPEC = "([^"]+)"/)?.[1];
-    expect(packageSpec).toBe("@linkbunny/mcp@0.1.11");
+    expect(packageSpec).toBe("@linkbunny/mcp@0.1.12");
     expect(readme).toContain(`npx -y ${packageSpec} login`);
   });
 });
