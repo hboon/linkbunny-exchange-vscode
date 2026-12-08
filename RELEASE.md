@@ -31,7 +31,7 @@ environment variables.
 Install the exact VSIX in a fresh disposable desktop VS Code profile and select
 the Copilot harness. Verify the extension-provided **LinkBunny Exchange** appears
 in **MCP: List Servers**. Use browser sign-in through
-`npx -y @linkbunny/mcp@0.1.12 login` on the launch host and keep native server
+`npx -y @linkbunny/mcp@0.1.15 login` on the launch host and keep native server
 trust and tool approvals enabled. Select only Exchange's `get_status` in
 Copilot and authorize one read. Record VSIX digest, harness and provider
 identity, and a sanitized record of the successful tool event. See the

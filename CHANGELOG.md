@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Uses `@linkbunny/mcp@0.1.15` so the local server accepts paused and rejected site statuses.
+
 ## 1.0.1
 
 - Uses the local stdio server from `@linkbunny/mcp@0.1.12`.
