@@ -52,7 +52,7 @@ describe("activate", () => {
     expect(definition).toBeInstanceOf(McpStdioServerDefinition);
     expect(definition!.label).toBe("LinkBunny Exchange");
     expect(definition!.command).toBe("npx");
-    expect(definition!.args).toEqual(["-y", "@linkbunny/mcp@0.1.15"]);
+    expect(definition!.args).toEqual(["-y", "@linkbunny/mcp@0.1.16"]);
     expect(definition!.env).toBeUndefined();
   });
 
